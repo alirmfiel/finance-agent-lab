@@ -36,3 +36,7 @@ python3 -m venv .venv
 Verified `main` / `origin/main` before implementation:
 [`e1ddaf973bdaf668f6a425f86cdabcaea23d09f1`](https://github.com/alirmfiel/finance-agent-lab/commit/e1ddaf973bdaf668f6a425f86cdabcaea23d09f1).
 This initial commit is distinct from the prepared application baseline.
+
+## Лабораторная работа № 2
+
+[Итоговый отчёт и доказательства экспериментов](lab_2/REPORT.md).
